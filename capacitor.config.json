@@ -1,0 +1,6 @@
+{
+  "appId": "com.animesahab.app",
+  "appName": "Anime Sahab",
+  "webDir": "dist",
+  "server": { "androidScheme": "https" }
+}
